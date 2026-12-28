@@ -64,36 +64,46 @@ Untuk endpoint admin, ubah role akun admin menjadi `admin` melalui phpMyAdmin se
 - Nama tabel dan kolom mengikuti rancangan tabel KopiLokal: `user`, `kategori`, `coffee`, `pesanan`, `detail_pesanan`, `transaksi`.
 
 
-Hari 1 — 26 Desember 2026 (10 commit)
-No.	Jam	Nama Commit	Penjelasan
-1	08.00	Initialize KopiLokal backend	Membuat struktur awal backend.
-2	08.30	Configure Express server	Mengatur server Express.
-3	09.00	Configure database connection	Menghubungkan aplikasi dengan database PostgreSQL.
-4	09.30	Add user model	Membuat model data pengguna.
-5	10.00	Add coffee model	Membuat model data kopi.
-6	10.30	Add category model	Membuat model kategori kopi.
-7	13.00	Add authentication controller	Menambahkan proses autentikasi.
-8	13.30	Add registration endpoint	Menambahkan endpoint registrasi.
-9	14.00	Add login endpoint	Menambahkan endpoint login.
-10	15.00	Add JWT authentication middleware	Menambahkan middleware autentikasi JWT.
 
-Hari 2 — 27 Desember 2026 (10 commit)
-No.	Jam	Nama Commit	Penjelasan
-11	08.00	Add coffee CRUD endpoints	Menambahkan endpoint CRUD kopi.
-12	08.30	Add coffee search feature	Menambahkan fitur pencarian kopi.
-13	09.00	Add category CRUD endpoints	Menambahkan pengelolaan kategori.
-14	09.30	Add order model and controller	Menambahkan model dan controller pesanan.
-15	10.00	Add order endpoints	Menambahkan endpoint pesanan.
-16	10.30	Add transaction model	Menambahkan model transaksi.
-17	13.00	Add transaction endpoints	Menambahkan endpoint transaksi.
-18	13.30	Add role authorization middleware	Menambahkan pemeriksaan hak akses pengguna.
-19	14.00	Add Swagger API documentation	Menambahkan dokumentasi API Swagger.
-20	15.00	Configure Vercel deployment	Menyiapkan konfigurasi deployment Vercel.
 
-Hari 3 — 28 Desember 2026 (5 commit)
-No.	Jam	Nama Commit	Penjelasan
-21	08.00	Update project README	Melengkapi panduan penggunaan project.
-22	09.00	Add software requirements specification	Menambahkan dokumentasi kebutuhan sistem (SRS).
-23	10.00	Add database ERD documentation	Menambahkan diagram struktur dan relasi database.
-24	11.00	Add system use case documentation	Menambahkan diagram interaksi Admin dan Pelanggan.
-25	13.00	Finalize KopiLokal project documentation	Merapikan dokumentasi akhir project.
+
+### **Hari 1 — 26 Desember 2026 (10 commit)**
+
+| No. | Jam   | Nama Commit                       | Penjelasan                                         |
+| --- | ----- | --------------------------------- | -------------------------------------------------- |
+| 1   | 08.00 | Initialize KopiLokal backend      | Membuat struktur awal backend.                     |
+| 2   | 08.30 | Configure Express server          | Mengatur server Express.                           |
+| 3   | 09.00 | Configure database connection     | Menghubungkan aplikasi dengan database PostgreSQL. |
+| 4   | 09.30 | Add user model                    | Membuat model data pengguna.                       |
+| 5   | 10.00 | Add coffee model                  | Membuat model data kopi.                           |
+| 6   | 10.30 | Add category model                | Membuat model kategori kopi.                       |
+| 7   | 13.00 | Add authentication controller     | Menambahkan proses autentikasi.                    |
+| 8   | 13.30 | Add registration endpoint         | Menambahkan endpoint registrasi.                   |
+| 9   | 14.00 | Add login endpoint                | Menambahkan endpoint login.                        |
+| 10  | 15.00 | Add JWT authentication middleware | Menambahkan middleware autentikasi JWT.            |
+
+### **Hari 2 — 27 Desember 2026 (10 commit)**
+
+| No. | Jam   | Nama Commit                       | Penjelasan                                  |
+| --- | ----- | --------------------------------- | ------------------------------------------- |
+| 11  | 08.00 | Add coffee CRUD endpoints         | Menambahkan endpoint CRUD kopi.             |
+| 12  | 08.30 | Add coffee search feature         | Menambahkan fitur pencarian kopi.           |
+| 13  | 09.00 | Add category CRUD endpoints       | Menambahkan pengelolaan kategori.           |
+| 14  | 09.30 | Add order model and controller    | Menambahkan model dan controller pesanan.   |
+| 15  | 10.00 | Add order endpoints               | Menambahkan endpoint pesanan.               |
+| 16  | 10.30 | Add transaction model             | Menambahkan model transaksi.                |
+| 17  | 13.00 | Add transaction endpoints         | Menambahkan endpoint transaksi.             |
+| 18  | 13.30 | Add role authorization middleware | Menambahkan pemeriksaan hak akses pengguna. |
+| 19  | 14.00 | Add Swagger API documentation     | Menambahkan dokumentasi API Swagger.        |
+| 20  | 15.00 | Configure Vercel deployment       | Menyiapkan konfigurasi deployment Vercel.   |
+
+### **Hari 3 — 28 Desember 2026 (5 commit)**
+
+| No. | Jam   | Nama Commit                              | Penjelasan                                         |
+| --- | ----- | ---------------------------------------- | -------------------------------------------------- |
+| 21  | 08.00 | Update project README                    | Melengkapi panduan penggunaan project.             |
+| 22  | 09.00 | Add software requirements specification  | Menambahkan dokumentasi kebutuhan sistem (SRS).    |
+| 23  | 10.00 | Add database ERD documentation           | Menambahkan diagram struktur dan relasi database.  |
+| 24  | 11.00 | Add system use case documentation        | Menambahkan diagram interaksi Admin dan Pelanggan. |
+| 25  | 13.00 | Finalize KopiLokal project documentation | Merapikan dokumentasi akhir project.               |
+
